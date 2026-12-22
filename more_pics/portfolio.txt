@@ -1,0 +1,33 @@
+---------------------------------Scenario
+-chargement \ barre welcome apparaitions special (effect de zoom)
+-Hero Section
+-ouverture dela home page - au milieu (image de moi)- a gauche Hello I am ...  - a droite I am a full stack engineer I realise your projects (avec effet de texte défilant ou alternant (souvent appelé Text Slider ou Rotator)
+	- en haut au milieu (email) a droit menu [About\ Works\ Contact]
+	- effect paralax au milieu d'illustrations en raport avec linformatique en meme temps limage qui etqit au mileu se reduit et un transition fluide en bas pour faire aparaitre le about me 
+-section about me avec effect scroll down 
+-section [what i do] en zoom fluid avec paralax dillustration lie au code [Backend, Frontend]
+-section [my work] illusion optique dune illustration de desktop dans le quelle on tombe leffect optique nous fait comme si cest reel
+-section My techstack
+-section contact apparation illusion optique
+---------------------------------outils
+- Framework CSS : Tailwind CSS
+- GSAP (GreenSock) 
+- Framer Motion 
+- Lenis Scroll 
+
+
+
+
+
+liens : 
+p1 - p6 = https://web-eta-two-94.vercel.app/
+1 - 15 = https://scolia.services-ztf.com/login
+k1 - k5 et a20 - a24 = https://bensikin.services-ztf.com/admin/login     === (le mobile) - bs - bs6 = bensikin
+b1 - b4 = https://beauty-liard-one.vercel.app/#hero
+c1 - c4 = https://kyra-website-rose.vercel.app/
+
+n_m - n_m3 et n_w - n_w3 -------njangi
+
+D1 - D4 - drone project
+
+f1 - f8 - kmerfarm
