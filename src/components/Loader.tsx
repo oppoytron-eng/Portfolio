@@ -14,11 +14,11 @@ export default function Loader({ onComplete }: LoaderProps) {
       setProgress((prev) => {
         if (prev >= 100) {
           clearInterval(timer);
-          setTimeout(() => setShowWelcome(true), 400);
+          setTimeout(() => setShowWelcome(true), 100);
           return 100;
         }
         // Random incremental progress for more 'organic' feel
-        const inc = Math.floor(Math.random() * 5) + 1;
+        const inc = Math.floor(Math.random() * 5) + 8;
         return Math.min(prev + inc, 100);
       });
     }, 40);
@@ -32,7 +32,7 @@ export default function Loader({ onComplete }: LoaderProps) {
           key="loader-bar"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, filter: "blur(20px)" }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.3 }}
           className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-zinc-950"
         >
           <div className="relative w-48 h-[1px] bg-zinc-900">
@@ -61,7 +61,7 @@ export default function Loader({ onComplete }: LoaderProps) {
               opacity: [0, 1, 1, 0],
             }}
             transition={{ 
-              duration: 2, 
+              duration: 1, 
               times: [0, 0.1, 0.8, 1],
               ease: [0.7, 0, 0.3, 1] 
             }}
@@ -78,7 +78,7 @@ export default function Loader({ onComplete }: LoaderProps) {
           <motion.div 
             initial={{ opacity: 0 }}
             animate={{ opacity: [0, 1, 0] }}
-            transition={{ duration: 2.2, times: [0, 0.8, 1] }}
+            transition={{ duration: 1.1, times: [0, 0.8, 1] }}
             className="absolute inset-0 bg-white pointer-events-none"
           />
         </motion.div>

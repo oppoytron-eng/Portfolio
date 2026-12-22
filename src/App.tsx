@@ -55,7 +55,9 @@ function Home() {
 }
 
 export default function App() {
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(
+    () => window.location.pathname === '/' && !sessionStorage.getItem('intro')
+  );
 
   useEffect(() => {
     const lenis = new Lenis({
@@ -68,18 +70,12 @@ export default function App() {
       touchMultiplier: 2,
     });
 
-    function raf(time: number) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
+    const update = (time: number) => lenis.raf(time * 1000);
     lenis.on('scroll', ScrollTrigger.update);
-    gsap.ticker.add((time) => {
-      lenis.raf(time * 1000);
-    });
+    gsap.ticker.add(update);
 
     return () => {
+      gsap.ticker.remove(update);
       lenis.destroy();
     };
   }, []);
@@ -101,7 +97,7 @@ export default function App() {
 
         <AnimatePresence mode="wait">
           {loading ? (
-            <Loader onComplete={() => setLoading(false)} />
+            <Loader onComplete={() => { sessionStorage.setItem('intro', '1'); setLoading(false); }} />
           ) : (
             <motion.div
               key="content"

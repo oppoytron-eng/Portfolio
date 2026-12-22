@@ -184,7 +184,7 @@ export default function ProjectGalleryModal({
                     <img
                       src={currentImage.src}
                       alt={currentImage.alt}
-                      loading="lazy"
+                      loading="eager"
                       onLoad={(e) => {
                         const img = e.currentTarget;
                         if (img.naturalHeight > img.naturalWidth && !detectedPortrait[currentImage.src]) {
@@ -268,7 +268,7 @@ export default function ProjectGalleryModal({
                         }`}
                       >
                         <img
-                          src={img.src}
+                          src={img.src.replace(/\/([^/]+)$/, '/thumbs/$1')}
                           alt={img.alt}
                           loading="lazy"
                           className="w-full h-full object-contain"
