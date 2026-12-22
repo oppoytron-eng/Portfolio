@@ -4,9 +4,9 @@ import { CONTACT_INFO } from '../constants';
 
 export default function Header() {
   const navItems = [
-    { name: 'About Me', hash: '#about' },
-    { name: 'Works', hash: '#works' },
-    { name: 'Contact', hash: '#contact' },
+    { name: 'About Me', to: '/#about' },
+    { name: 'Works', to: '/projects' },
+    { name: 'Contact', to: '/#contact' },
   ];
 
   return (
@@ -17,7 +17,7 @@ export default function Header() {
       className="fixed top-0 left-0 w-full z-40 px-8 py-6 mix-blend-difference"
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <div className="w-1/3 text-[10px] font-mono tracking-widest text-white/50 uppercase hidden md:block">
+        <div className="w-1/3 text-[10px] font-mono tracking-widest text-white/70 uppercase hidden md:block">
           Portfolio — 2026
         </div>
         
@@ -31,7 +31,7 @@ export default function Header() {
           {navItems.map((item) => (
             <Link 
               key={item.name} 
-              to={`/${item.hash}`} 
+              to={item.to} 
               className="text-xs font-mono tracking-widest hover:text-white/70 transition-colors uppercase"
             >
               {item.name}

@@ -42,7 +42,7 @@ export default function Loader({ onComplete }: LoaderProps) {
               className="absolute top-0 left-0 h-full bg-white shadow-[0_0_20px_white]"
             />
           </div>
-          <span className="mt-6 text-[9px] font-mono tracking-[0.3em] text-zinc-600 uppercase">
+          <span className="mt-6 text-[9px] font-mono tracking-[0.3em] text-zinc-400 uppercase">
             Systems Initializing {progress}%
           </span>
         </motion.div>

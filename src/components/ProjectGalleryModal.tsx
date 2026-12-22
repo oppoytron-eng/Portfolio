@@ -121,7 +121,7 @@ export default function ProjectGalleryModal({
                 ))}
               </div>
               {images.length > 0 && (
-                <p className="text-[11px] font-mono text-zinc-500 uppercase tracking-widest mt-1">
+                <p className="text-[11px] font-mono text-zinc-300 uppercase tracking-widest mt-1">
                   {String(currentIndex + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}
                   {currentImage?.label ? ` — ${currentImage.label}` : ''}
                 </p>
@@ -216,7 +216,7 @@ export default function ProjectGalleryModal({
                 <p className="text-sm font-mono uppercase tracking-widest text-zinc-400 mb-3">
                   Screenshots coming soon
                 </p>
-                <p className="text-zinc-500 text-sm leading-relaxed">
+                <p className="text-zinc-300 text-sm leading-relaxed">
                   {project.pendingAssetsNote ?? "No image is available for this project yet."}
                 </p>
               </div>
@@ -238,7 +238,7 @@ export default function ProjectGalleryModal({
                   >
                     <ChevronLeft size={14} /> Previous
                   </button>
-                  <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-widest">
+                  <span className="text-[10px] font-mono text-zinc-300 uppercase tracking-widest">
                     Swipe to browse
                   </span>
                   <button

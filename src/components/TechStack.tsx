@@ -14,7 +14,13 @@ import {
   Database,
   Terminal,
   Code,
-  Server
+  Server,
+  Wind,
+  Rocket,
+  Waves,
+  Box,
+  Plane,
+  Radar
 } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -31,7 +37,13 @@ const techs = [
   { name: "TypeScript", icon: Dna, color: "text-blue-500", glow: "shadow-blue-500/50" },
   { name: "Github", icon: Github, color: "text-white", glow: "shadow-white/50" },
   { name: "Laravel", icon: Server, color: "text-red-500", glow: "shadow-red-500/50" },
-  { name: "Shell", icon: Terminal, color: "text-zinc-500", glow: "shadow-zinc-500/50" },
+  { name: "Shell", icon: Terminal, color: "text-zinc-300", glow: "shadow-zinc-500/50" },
+  { name: "Tailwind", icon: Wind, color: "text-sky-400", glow: "shadow-sky-400/50" },
+  { name: "Vite", icon: Rocket, color: "text-violet-400", glow: "shadow-violet-400/50" },
+  { name: "Lenis", icon: Waves, color: "text-pink-400", glow: "shadow-pink-400/50" },
+  { name: "Gazebo", icon: Box, color: "text-orange-400", glow: "shadow-orange-400/50" },
+  { name: "PX4", icon: Plane, color: "text-indigo-400", glow: "shadow-indigo-400/50" },
+  { name: "QGroundControl", icon: Radar, color: "text-teal-400", glow: "shadow-teal-400/50" },
 ];
 
 export default function TechStack() {
@@ -86,7 +98,7 @@ export default function TechStack() {
   }, []);
 
   return (
-    <section ref={containerRef} className="relative py-32 bg-zinc-950 z-20 overflow-hidden border-t border-zinc-900">
+    <section ref={containerRef} className="relative py-14 bg-zinc-950 z-20 overflow-hidden border-t border-zinc-900">
       {/* Background Decorative Parallax Icons */}
       <div className="absolute inset-0 pointer-events-none opacity-[0.03] overflow-hidden">
         <div className="absolute top-10 right-10 rotate-12 scale-150">
@@ -98,8 +110,8 @@ export default function TechStack() {
       </div>
 
       <div className="max-w-7xl mx-auto px-8 relative z-10">
-        <div className="mb-20">
-          <div className="text-[10px] font-mono tracking-[0.3em] text-zinc-600 uppercase mb-4">
+        <div className="mb-10">
+          <div className="text-[10px] font-mono tracking-[0.3em] text-zinc-400 uppercase mb-4">
             [ 02 — Arsenal ]
           </div>
           <h2 className="text-6xl font-bold tracking-tighter text-white">TECH STACK</h2>
@@ -109,7 +121,7 @@ export default function TechStack() {
           {techs.map((tech, i) => (
             <div
               key={tech.name}
-              className="group tech-card p-12 border-r border-b border-zinc-900 flex flex-col items-center justify-center transition-all duration-700 hover:z-20 relative overflow-hidden bg-zinc-950 hover:bg-zinc-900/40 backdrop-blur-sm"
+              className="group tech-card px-3 py-12 border-r border-b border-zinc-900 flex flex-col items-center justify-center transition-all duration-700 hover:z-20 relative overflow-hidden bg-zinc-950 hover:bg-zinc-900/40 backdrop-blur-sm"
             >
               {/* Specialized Neon Glow Filter */}
               <div 
@@ -130,14 +142,14 @@ export default function TechStack() {
                   />
                 </div>
 
-                <span className="text-[11px] font-mono tracking-[0.35em] text-zinc-500 group-hover:text-white transition-colors uppercase font-medium">
+                <span className="text-center text-[11px] font-mono tracking-[0.35em] text-zinc-300 group-hover:text-white transition-colors uppercase font-medium">
                   {tech.name}
                 </span>
               </div>
               
               {/* Micro-detail Deco */}
               <div className="absolute inset-x-0 bottom-0 p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out border-t border-white/5 bg-zinc-950/90">
-                <div className="flex justify-between items-center text-[7px] font-mono uppercase tracking-[0.4em] text-zinc-500">
+                <div className="flex justify-between items-center text-[7px] font-mono uppercase tracking-[0.4em] text-zinc-300">
                   <span className="flex items-center gap-1.5">
                     <span className="w-1 h-1 rounded-full bg-emerald-500/80 shadow-[0_0_5px_rgba(16,185,129,0.5)]" />
                     LIVE_CORE

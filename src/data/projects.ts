@@ -56,7 +56,7 @@ const scoliaImages: ProjectImage[] = sortImagesNumerically(
   }))
 );
 
-const bensikinImages: ProjectImage[] = sortImagesNumerically([
+const bensikinImages: ProjectImage[] = [
   ...Array.from({ length: 5 }, (_, i) => ({
     src: `/projects/bensikin/k${i + 1}.webp`,
     alt: `Bensikin Admin — web admin interface ${i + 1}`,
@@ -81,7 +81,7 @@ const bensikinImages: ProjectImage[] = sortImagesNumerically([
     orientation: 'portrait' as const,
     label: 'Mobile',
   })),
-]);
+];
 
 const connectlyImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 6 }, (_, i) => ({
@@ -191,11 +191,11 @@ export const PROJECTS: Project[] = [
     aliases: ['scolia'],
     title: 'Scolia (CarteSchool)',
     shortDescription:
-      "School ID card management: photo capture, validation, QR codes and print-ready PDF generation.",
+      "Create school ID cards: take photos, validate them, add QR codes and export print-ready PDFs.",
     description:
-      "Web platform for school ID cards, covering schools, classes, students and multi-role users (Admin, Principal, Supervisor, Operator), with photo capture and validation, QR code generation, per-class print job tracking and notifications.",
+      "A web platform to produce school ID cards. It manages schools, classes and students, with four user roles (Admin, Principal, Supervisor, Operator). Users capture and validate photos, generate QR codes, track print jobs for each class and receive notifications.",
     types: ['Web'],
-    technologies: ['Web', 'PDF & QR'],
+    technologies: ['QR Code', 'PDF'],
     url: 'https://scolia.services-ztf.com/login',
     coverImage: '/projects/scolia/1.webp',
     coverOrientation: 'landscape',
@@ -207,11 +207,11 @@ export const PROJECTS: Project[] = [
     id: 'bensikin',
     title: 'Bensikin',
     shortDescription:
-      "Motorcycle taxi platform combining a web admin back-office and a driver/customer mobile app.",
+      "A motorcycle taxi platform with a web back-office and a mobile app for drivers and customers.",
     description:
-      "Complete motorcycle taxi ecosystem: web admin panel (dashboard, rides, drivers, KYC, customers, finances, notifications, settings, audit) and mobile app (login, online availability, map, daily performance, missions, wallet and documents).",
+      "A complete motorcycle taxi service. The web admin panel manages rides, drivers, identity checks (KYC), customers, finances, notifications, settings and audit logs. The mobile app covers login, online availability, map, daily performance, missions, wallet and documents.",
     types: ['Web', 'Mobile'],
-    technologies: ['Web & Mobile', 'Real time'],
+    technologies: ['À compléter'],
     url: 'https://bensikin.services-ztf.com/admin/login',
     coverImage: '/projects/bensikin/k2.webp',
     coverOrientation: 'landscape',
@@ -223,11 +223,11 @@ export const PROJECTS: Project[] = [
     id: 'njangi',
     title: 'NjangiPay (Njangi)',
     shortDescription:
-      "Tontine and loan fund management on web and mobile: contributions, meetings, treasury and member tracking.",
+      "Manage tontines and loans on web and mobile: contributions, meetings, treasury and members.",
     description:
-      "Web and mobile app for tontines and associations: treasury dashboard in FCFA, members and guarantors, internal rules, meetings and rounds, Mobile Money contributions, loan fund with board approval and repayment tracking, emergency fund and general ledger.",
+      "A web and mobile app for tontines and associations. It tracks members and guarantors, internal rules, meetings, rounds and Mobile Money contributions. It also handles the loan fund (board approval and repayments), the emergency fund, the general ledger and a treasury dashboard in FCFA.",
     types: ['Web', 'Mobile'],
-    technologies: ['Fintech', 'Web & Mobile'],
+    technologies: ['Mobile Money'],
     coverImage: '/projects/njangi/n_w.webp',
     coverOrientation: 'landscape',
     accentColor: 'bg-amber-950',
@@ -237,11 +237,11 @@ export const PROJECTS: Project[] = [
     id: 'kmerfarm',
     title: 'Kmerfarm',
     shortDescription:
-      "Agricultural e-commerce platform in Cameroon: livestock, seeds, animal feed, equipment and Mobile Money payment.",
+      "An online agricultural store in Cameroon: livestock, seeds, animal feed and equipment, paid by Mobile Money.",
     description:
-      "Marketplace for farmers and breeders in Cameroon: category catalogue, search, cart, pickup point delivery and checkout with Orange Money and MTN Mobile Money.",
+      "A marketplace for farmers and breeders in Cameroon. Buyers browse categories, search products, fill a cart, choose a pickup point and pay with Orange Money or MTN Mobile Money.",
     types: ['Web'],
-    technologies: ['E-commerce', 'Mobile Money'],
+    technologies: ['Orange Money', 'MTN Mobile Money'],
     coverImage: '/projects/kmerfarm/f1.webp',
     coverOrientation: 'landscape',
     accentColor: 'bg-emerald-950',
@@ -252,11 +252,11 @@ export const PROJECTS: Project[] = [
     aliases: ['web-eta'],
     title: 'Connectly',
     shortDescription:
-      "Team and community messaging web app with groups, conversations and a demo mode.",
+      "A web messaging app for teams and communities, with groups, chats and a demo mode.",
     description:
-      "Web messaging interface with user login (and demo mode), Messages, Notifications, Profile and Settings, plus management of public groups, open conversations, people and invitations.",
+      "A web messaging app. Users log in or try the demo mode, then use messages, notifications, profile and settings. They can also manage public groups, open conversations, contacts and invitations.",
     types: ['Web'],
-    technologies: ['Messaging', 'Web'],
+    technologies: ['Vercel'],
     url: 'https://web-eta-two-94.vercel.app/',
     coverImage: '/projects/web-eta/p2.webp',
     coverOrientation: 'landscape',
@@ -268,11 +268,11 @@ export const PROJECTS: Project[] = [
     aliases: ['beauty-liard'],
     title: "L'Officine L'AURA",
     shortDescription:
-      "Showcase site and configurator for made-to-measure botanical skincare (custom serum).",
+      "A showcase site with a configurator to create a custom botanical serum.",
     description:
-      "Cosmetics web experience built around custom formulation: editorial presentation, access to diagnostics and formulas, and an interactive workshop to adjust active ingredient concentrations.",
+      "A skincare website focused on made-to-measure products. Visitors discover the brand, access skin diagnostics and formulas, and adjust the concentration of active ingredients in an interactive workshop.",
     types: ['Web'],
-    technologies: ['Configurator', 'Web'],
+    technologies: ['Vercel'],
     url: 'https://beauty-liard-one.vercel.app/#hero',
     coverImage: '/projects/beauty/b1.webp',
     coverOrientation: 'landscape',
@@ -283,11 +283,11 @@ export const PROJECTS: Project[] = [
     id: 'kyra',
     title: 'Kyra (Kayla Italian Store)',
     shortDescription:
-      "Online storefront for premium Italian ready-to-wear and leather goods, with brand filtering and WhatsApp ordering.",
+      "An online store for premium Italian clothing and leather goods, with brand filters and WhatsApp ordering.",
     description:
-      "Website for a fashion boutique in Awae, Yaoundé: items imported from Europe, catalogue filtered by house and brand, direct booking via WhatsApp and delivery information.",
+      "A website for a fashion boutique in Awae, Yaoundé, selling items imported from Europe. Visitors filter the catalogue by house and brand, reserve items on WhatsApp and check delivery details.",
     types: ['Web'],
-    technologies: ['E-commerce', 'WhatsApp'],
+    technologies: ['WhatsApp', 'Vercel'],
     url: 'https://kyra-website-rose.vercel.app/',
     coverImage: '/projects/kyra/c1.webp',
     coverOrientation: 'landscape',
@@ -298,9 +298,9 @@ export const PROJECTS: Project[] = [
     id: 'drone-project',
     title: 'Drone project',
     shortDescription:
-      "Drone flight and fleet simulation in Gazebo, with PX4 control and telemetry through QGroundControl.",
+      "Drone and fleet flight simulation in Gazebo, controlled with PX4 and monitored in QGroundControl.",
     description:
-      "Multicopter simulations (x500_mono_cam model and a swarm of five X3 drones) in Gazebo, with map tracking, takeoff and flight status and telemetry in QGroundControl (PX4 Autopilot).",
+      "Multicopter simulations in Gazebo: a single drone with a camera (x500_mono_cam) and a swarm of five X3 drones. PX4 Autopilot controls the flights, and QGroundControl shows the map, takeoff, flight status and telemetry.",
     types: ['Drone'],
     technologies: ['Gazebo', 'PX4 Autopilot', 'QGroundControl'],
     coverImage: '/projects/drone/D3.webp',
@@ -313,11 +313,11 @@ export const PROJECTS: Project[] = [
     id: 'mbio-back-office',
     title: 'MBIO-BACK-OFFICE',
     shortDescription:
-      "Admin dashboard to track drivers, customers, rides and revenue in real time.",
+      "An admin dashboard to track drivers, customers, rides and revenue in real time.",
     description:
-      "Administration back-office: summary dashboard (drivers online and offline, customers, rides, revenue in FCFA, notifications, active sessions) and management of customers, rides, drivers, finances, roles and settings.",
+      "An administration back-office. The dashboard shows online and offline drivers, customers, rides, revenue in FCFA, notifications and active sessions. Admins also manage customers, rides, drivers, finances, roles and settings.",
     types: ['Web'],
-    technologies: ['Dashboard', 'Real time'],
+    technologies: ['À compléter'],
     coverImage: '/projects/bensikin/a24.webp',
     coverOrientation: 'landscape',
     accentColor: 'bg-purple-900',

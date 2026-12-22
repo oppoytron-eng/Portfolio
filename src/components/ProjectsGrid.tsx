@@ -31,7 +31,7 @@ export default function ProjectsGrid() {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div>
-            <div className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase mb-4">
+            <div className="text-[10px] font-mono tracking-[0.4em] text-zinc-400 uppercase mb-4">
               [ Projects — Archive ]
             </div>
             <h2 className="text-4xl sm:text-6xl font-bold tracking-tighter text-white">
@@ -120,12 +120,12 @@ export default function ProjectsGrid() {
                     </>
                   ) : (
                     <div className="w-full h-full bg-zinc-900/90 flex flex-col items-center justify-center p-6 text-center">
-                      <Images size={28} strokeWidth={1} className="text-zinc-600 mb-3" />
+                      <Images size={28} strokeWidth={1} className="text-zinc-400 mb-3" />
                       <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-zinc-400">
                         Screenshots coming soon
                       </span>
                       {project.pendingAssetsNote && (
-                        <p className="text-[11px] text-zinc-600 mt-2 max-w-[260px] leading-relaxed">
+                        <p className="text-[11px] text-zinc-400 mt-2 max-w-[260px] leading-relaxed">
                           {project.pendingAssetsNote}
                         </p>
                       )}
@@ -167,7 +167,7 @@ export default function ProjectsGrid() {
                     {project.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-zinc-500 border border-zinc-800/80 rounded"
+                        className="px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-zinc-300 border border-zinc-800/80 rounded"
                       >
                         {tech}
                       </span>
@@ -194,7 +194,7 @@ export default function ProjectsGrid() {
                     </Link>
 
                     {!project.url && (
-                      <span aria-disabled="true" className="ml-auto px-4 py-2 rounded-full border border-zinc-900 text-[10px] font-mono uppercase tracking-widest text-zinc-600 cursor-not-allowed">
+                      <span aria-disabled="true" className="ml-auto px-4 py-2 rounded-full border border-zinc-900 text-[10px] font-mono uppercase tracking-widest text-zinc-400 cursor-not-allowed">
                         No public demo
                       </span>
                     )}

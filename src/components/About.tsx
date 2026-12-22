@@ -9,57 +9,12 @@ export default function About() {
   const containerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      // 1. DEPTH EFFECT : La section s'enfonce quand on arrive à la fin
-      gsap.to(contentRef.current, {
-        scale: 0.85,
-        opacity: 0,
-        filter: "blur(12px)",
-        ease: "power1.inOut",
-        scrollTrigger: {
-          trigger: containerRef.current,
-          start: "bottom 70%", // Déclenche le zoom vers la fin de la section
-          end: "bottom top",
-          scrub: true,
-        }
-      });
-
-      // 2. PARALLAX FUTURISTE : Les icônes s'envolent plus vite
-      gsap.to('.about-float', {
-        y: (i, target) => -(target.dataset.speed || 100) * 2.5,
-        rotate: 15,
-        ease: "none",
-        scrollTrigger: {
-          trigger: containerRef.current,
-          start: 'top bottom',
-          end: 'bottom top',
-          scrub: 1.5,
-        }
-      });
-
-      // 3. ENTRÉE CINÉMATIQUE : Apparition fluide des textes
-      gsap.from('.reveal-text', {
-        y: 40,
-        opacity: 0,
-        stagger: 0.15,
-        duration: 1.2,
-        ease: 'power4.out',
-        scrollTrigger: {
-          trigger: contentRef.current,
-          start: 'top 75%',
-        }
-      });
-    }, containerRef);
-    
-    return () => ctx.revert();
-  }, []);
 
   return (
     <section 
       id="about" 
       ref={containerRef} 
-      className="relative py-40 px-8 bg-zinc-950 border-t border-zinc-900 overflow-hidden"
+      className="relative pt-24 pb-10 px-8 bg-zinc-950 border-t border-zinc-900 overflow-hidden"
       style={{ perspective: "1000px" }} // Indispensable pour l'effet de profondeur
     >
       {/* Background Deep Elements (Lignes de fuite technologiques) */}
@@ -85,12 +40,12 @@ export default function About() {
           
           {/* Left Column : Mission */}
           <div className="lg:col-span-4 reveal-text">
-            <div className="text-[10px] font-mono tracking-[0.5em] text-zinc-600 uppercase mb-10 flex items-center gap-4">
+            <div className="text-[10px] font-mono tracking-[0.5em] text-zinc-400 uppercase mb-10 flex items-center gap-4">
               <span className="w-12 h-[1px] bg-zinc-800"></span>
               [ 01 — Mission ]
             </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tighter text-white leading-tight">
-              Designing <span className="text-zinc-500">complete systems</span>, from software architecture to deployment.
+              Designing <span className="text-zinc-300">complete systems</span>, from software architecture to deployment.
             </h2>
           </div>
           
@@ -108,19 +63,19 @@ export default function About() {
             {/* Specialties Grid */}
             <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-16 pt-20 border-t border-zinc-900/50 reveal-text">
                <div className="space-y-5 group">
-                 <h4 className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase group-hover:text-zinc-400 transition-colors">
+                 <h4 className="text-[10px] font-mono tracking-[0.4em] text-zinc-400 uppercase group-hover:text-white transition-colors">
                    Systems & Fullstack Engineering
                  </h4>
-                 <p className="text-zinc-500 font-light leading-relaxed text-base group-hover:text-zinc-400 transition-colors">
+                 <p className="text-zinc-300 font-light leading-relaxed text-base group-hover:text-white transition-colors">
                   Coherent multi-platform architectures connecting user apps, admin dashboards, APIs and physical or simulated systems.
                  </p>
                </div>
 
                <div className="space-y-5 group">
-                 <h4 className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase group-hover:text-zinc-400 transition-colors">
+                 <h4 className="text-[10px] font-mono tracking-[0.4em] text-zinc-400 uppercase group-hover:text-white transition-colors">
                    DevOps & Deployment Culture
                  </h4>
-                 <p className="text-zinc-500 font-light leading-relaxed text-base group-hover:text-zinc-400 transition-colors">
+                 <p className="text-zinc-300 font-light leading-relaxed text-base group-hover:text-white transition-colors">
                   Continuous integration, automated deployments and infrastructure management to keep each system running smoothly and securely.
                  </p>
                </div>

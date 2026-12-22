@@ -17,7 +17,7 @@ export default function Contact() {
       </div>
 
       <div className="relative z-10 w-full max-w-5xl px-8 flex flex-col items-center text-center">
-        <div className="text-[10px] font-mono tracking-widest text-white/40 uppercase mb-8">
+        <div className="text-[10px] font-mono tracking-widest text-white/70 uppercase mb-8">
           [ 03 — Connection ]
         </div>
         
@@ -41,7 +41,7 @@ export default function Contact() {
               name="name"
               required
               placeholder="YOUR NAME" 
-              className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/20 focus:placeholder:text-white/40 transition-all uppercase tracking-tight"
+              className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/50 focus:placeholder:text-white/70 transition-all uppercase tracking-tight"
             />
             <div className="absolute bottom-0 left-0 w-0 h-[1px] bg-white group-focus-within:w-full transition-all duration-500" />
           </div>
@@ -51,7 +51,7 @@ export default function Contact() {
               name="email"
               required
               placeholder="YOUR EMAIL" 
-              className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/20 focus:placeholder:text-white/40 transition-all uppercase tracking-tight"
+              className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/50 focus:placeholder:text-white/70 transition-all uppercase tracking-tight"
             />
             <div className="absolute bottom-0 left-0 w-0 h-[1px] bg-white group-focus-within:w-full transition-all duration-500" />
           </div>
@@ -61,7 +61,7 @@ export default function Contact() {
               required
               placeholder="MESSAGE" 
               rows={1}
-              className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/20 focus:placeholder:text-white/40 transition-all uppercase tracking-tight resize-none"
+              className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/50 focus:placeholder:text-white/70 transition-all uppercase tracking-tight resize-none"
             />
             <div className="absolute bottom-0 left-0 w-0 h-[1px] bg-white group-focus-within:w-full transition-all duration-500" />
           </div>
@@ -78,7 +78,7 @@ export default function Contact() {
               href={social.url} 
               target="_blank" 
               rel="noopener noreferrer"
-              className="text-[10px] font-mono tracking-widest text-white/30 uppercase hover:text-white transition-colors"
+              className="text-[10px] font-mono tracking-widest text-white/70 uppercase hover:text-white transition-colors"
             >
               {social.name}
             </a>

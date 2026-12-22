@@ -22,7 +22,7 @@ export default function ProjectDetail() {
       <div className="min-h-screen flex items-center justify-center bg-zinc-950 text-white font-mono uppercase tracking-widest px-6 text-center">
         <div>
           Project not found.{' '}
-          <Link to="/" className="ml-2 underline text-zinc-500 hover:text-white">
+          <Link to="/" className="ml-2 underline text-zinc-300 hover:text-white">
             Back to home
           </Link>
         </div>
@@ -46,11 +46,11 @@ export default function ProjectDetail() {
         animate={{ y: 0, opacity: 1 }}
         className="fixed top-0 left-0 w-full z-40 p-6 sm:p-8 flex justify-between items-center mix-blend-difference"
       >
-        <Link to="/#projects" className="group flex items-center gap-3 text-xs font-mono tracking-widest uppercase">
+        <Link to="/projects" className="group flex items-center gap-3 text-xs font-mono tracking-widest uppercase">
           <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
           Back to projects
         </Link>
-        <div className="text-[10px] font-mono tracking-[0.5em] text-white/40 uppercase hidden sm:block">
+        <div className="text-[10px] font-mono tracking-[0.5em] text-white/70 uppercase hidden sm:block">
           Portfolio — Project Analysis
         </div>
       </motion.nav>
@@ -63,7 +63,7 @@ export default function ProjectDetail() {
             transition={{ delay: 0.15 }}
           >
             <div className="flex flex-wrap items-center gap-3 mb-6">
-              <span className="text-[10px] font-mono tracking-widest text-zinc-600 uppercase">
+              <span className="text-[10px] font-mono tracking-widest text-zinc-400 uppercase">
                 [ Case Study ]
               </span>
               {project.types.map((type) => (
@@ -160,11 +160,11 @@ export default function ProjectDetail() {
         ) : (
           <div className="max-w-7xl mx-auto">
             <div className="border border-zinc-900 rounded-xl p-12 bg-zinc-900/30 text-center">
-              <Images size={32} strokeWidth={1} className="text-zinc-600 mx-auto mb-4" />
+              <Images size={32} strokeWidth={1} className="text-zinc-400 mx-auto mb-4" />
               <p className="text-xs font-mono uppercase tracking-[0.3em] text-zinc-400 mb-3">
                 Screenshots coming soon
               </p>
-              <p className="text-sm text-zinc-500 max-w-xl mx-auto leading-relaxed">
+              <p className="text-sm text-zinc-300 max-w-xl mx-auto leading-relaxed">
                 {project.pendingAssetsNote ?? "No screenshot has been added for this project yet."}
               </p>
             </div>
@@ -178,12 +178,12 @@ export default function ProjectDetail() {
             viewport={{ once: true }}
             className="mt-32 pt-24 border-t border-zinc-900 text-center"
           >
-            <div className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase mb-4">
+            <div className="text-[10px] font-mono tracking-[0.4em] text-zinc-400 uppercase mb-4">
               Next project
             </div>
             <Link
               to={`/project/${nextProject.id}`}
-              className="inline-flex items-center gap-4 sm:gap-6 text-3xl sm:text-5xl md:text-6xl font-bold tracking-tighter hover:text-zinc-500 transition-colors"
+              className="inline-flex items-center gap-4 sm:gap-6 text-3xl sm:text-5xl md:text-6xl font-bold tracking-tighter hover:text-zinc-300 transition-colors"
             >
               {nextProject.title} <ArrowLeft className="rotate-180" size={40} />
             </Link>

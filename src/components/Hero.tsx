@@ -94,7 +94,7 @@ export default function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.35, duration: 0.6 }}
-            className="mt-8 text-zinc-500 font-mono text-xs tracking-widest uppercase flex items-center gap-2 whitespace-nowrap"
+            className="mt-8 text-zinc-300 font-mono text-xs tracking-widest uppercase flex items-center gap-2 whitespace-nowrap"
           >
             <span className="w-8 h-[1px] bg-zinc-800"></span>
             Fullstack Developer / DevOps / Systems Builder
@@ -150,7 +150,7 @@ export default function Hero() {
             >
               <div className="w-8 h-1 bg-emerald-500 rounded-full" />
               <div className="w-4 h-1 bg-zinc-700 rounded-full" />
-              <span className="text-[7px] font-mono text-zinc-500 tracking-tighter">BIO_AUTH: OK</span>
+              <span className="text-[7px] font-mono text-zinc-300 tracking-tighter">BIO_AUTH: OK</span>
             </motion.div>
           </motion.div>
         </div>
@@ -163,7 +163,7 @@ export default function Hero() {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="space-y-6"
           >
-            <div className="flex items-center justify-end gap-3 text-[10px] font-mono tracking-widest text-zinc-600 uppercase">
+            <div className="flex items-center justify-end gap-3 text-[10px] font-mono tracking-widest text-zinc-400 uppercase">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
@@ -187,7 +187,7 @@ export default function Hero() {
       </div>
       
       <div data-speed="320" className="floating-icon float-medium absolute top-[10%] right-[15%] hidden lg:block">
-        <div className="bg-zinc-900/80 neon-glow backdrop-blur-md p-4 rounded-lg border border-white/5 font-mono text-[10px] text-zinc-500 shadow-2xl">
+        <div className="bg-zinc-900/80 neon-glow backdrop-blur-md p-4 rounded-lg border border-white/5 font-mono text-[10px] text-zinc-300 shadow-2xl">
           <div className="flex gap-2 mb-2">
             <div className="w-2 h-2 rounded-full bg-red-500/30"></div>
             <div className="w-2 h-2 rounded-full bg-yellow-500/30"></div>
@@ -204,7 +204,7 @@ export default function Hero() {
       </div>
 
       <div data-speed="350" className="floating-icon absolute bottom-[15%] right-[70%] p-6 border border-white/5 rounded-3xl bg-zinc-900/10 backdrop-blur-sm">
-        <Braces size={52} strokeWidth={0.5} className="neon-glow text-white/50" />
+        <Braces size={52} strokeWidth={0.5} className="neon-glow text-white/70" />
       </div>
       
       <div data-speed="240" className="floating-icon absolute top-[60%] right-[30%] p-4 border border-white/5 rounded-xl bg-zinc-900/10">
@@ -220,11 +220,11 @@ export default function Hero() {
       </div>
       
       <div data-speed="230" className="floating-icon absolute top-[50%] left-[2%] p-4 border border-white/5 rounded-2xl bg-zinc-900/10">
-        <Layers size={32} strokeWidth={1} className="neon-glow text-white/50" />
+        <Layers size={32} strokeWidth={1} className="neon-glow text-white/70" />
       </div>
       
       <div data-speed="310" className="floating-icon absolute top-[5%] left-[35%] p-4 border border-white/5 rounded-full bg-zinc-900/10">
-        <Database size={30} strokeWidth={1} className="neon-glow text-white/50" />
+        <Database size={30} strokeWidth={1} className="neon-glow text-white/70" />
       </div>
 
       {/* Extreme Parallax Blur Backgrounds */}

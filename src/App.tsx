@@ -15,7 +15,8 @@ import BackgroundWaves from './components/BackgroundWaves';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
-import Showcase from './components/Showcase';
+import Projects from './pages/Projects';
+import FeaturedProjects from './components/FeaturedProjects';
 import TechStack from './components/TechStack';
 import Contact from './components/Contact';
 import ProjectDetail from './pages/ProjectDetail';
@@ -47,7 +48,7 @@ function Home() {
     <div className="relative z-20">
       <Hero />
       <About />
-      <Showcase />
+      <FeaturedProjects />
       <TechStack />
       <Contact />
     </div>
@@ -109,6 +110,7 @@ export default function App() {
               <Header />
               <Routes>
                 <Route path="/" element={<Home />} />
+                <Route path="/projects" element={<Projects />} />
                 <Route path="/project/:id" element={<ProjectDetail />} />
               </Routes>
             </motion.div>
