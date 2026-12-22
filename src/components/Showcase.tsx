@@ -3,6 +3,8 @@ import { useNavigate } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Code2, Database, Cpu, Layers, Braces, Terminal } from 'lucide-react';
+import { getShowcaseProjects } from '../data/projects';
+import ProjectsGrid from './ProjectsGrid';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -65,14 +67,10 @@ export default function Showcase() {
     return () => ctx.revert();
   }, []);
 
-  const projects = [
-    { id: "carteschool", title: "CarteSchool", type: "Web App", color: "bg-blue-900", image: "/1.png" },
-    { id: "mbio-back-office", title: "MBIO-BACK-OFFICE", type: "Dashboard", color: "bg-purple-900", image: "/24.png" },
-    { id: "arcturus", title: "Arcturus", type: "E-commerce", color: "bg-emerald-900", image: "/3.png" },
-    { id: "zenith-os", title: "Zenith OS", type: "Identity", color: "bg-orange-900", image: "/4.png" },
-  ];
+  const projects = getShowcaseProjects();
 
   return (
+    <>
     <section id="works" ref={containerRef} className="relative h-screen w-full bg-transparent overflow-hidden border-t border-zinc-900">
       
       {/* Decorative Illustrations with Parallax */}
@@ -121,11 +119,12 @@ export default function Showcase() {
             className="absolute top-8 left-0 w-full pt-12 pb-24 px-12 grid grid-cols-1 gap-24"
           >
             {projects.map((project, i) => (
-              <div key={i} className="group cursor-pointer" onClick={() => navigate(`/project/${project.id}`)}>
-                <div className={`aspect-video w-full ${project.color} rounded-lg mb-6 overflow-hidden relative shadow-md group-hover:grayscale-0 transition-all duration-700`}>
+              <div key={project.id} className="group cursor-pointer" onClick={() => navigate(`/project/${project.id}`)}>
+                <div className={`aspect-video w-full ${project.accentColor} rounded-lg mb-6 overflow-hidden relative shadow-md group-hover:grayscale-0 transition-all duration-700`}>
                   <img 
-                    src={project.image} 
+                    src={project.coverImage} 
                     alt={project.title}
+                    loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-zinc-950/20 group-hover:bg-transparent transition-colors duration-500" />
@@ -139,7 +138,7 @@ export default function Showcase() {
                 <div className="flex items-end justify-between">
                   <div>
                     <h4 className="text-2xl font-bold tracking-tight">{project.title}</h4>
-                    <p className="text-[10px] font-mono tracking-widest text-zinc-500 uppercase mt-1">{project.type}</p>
+                    <p className="text-[10px] font-mono tracking-widest text-zinc-500 uppercase mt-1">{project.types.join(' / ')}</p>
                   </div>
                   <button className="px-6 py-2 border border-zinc-700 rounded-full text-[10px] font-mono uppercase tracking-widest hover:bg-white hover:text-black transition-all">
                     View Case
@@ -157,6 +156,8 @@ export default function Showcase() {
          <h2 className="text-4xl font-bold tracking-tighter text-white">SELECTED<br />WORKS</h2>
       </div>
     </section>
+    <ProjectsGrid />
+    </>
   );
 }
 
