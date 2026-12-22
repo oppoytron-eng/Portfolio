@@ -71,7 +71,7 @@ export default function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 2.5, duration: 1 }}
+            transition={{ delay: 0.2, duration: 0.6 }}
             className="hidden lg:block relative z-30"
           >
             <div className="inline-block bg-zinc-900/90 neon-glow-blue backdrop-blur-xl p-5 rounded-2xl border border-white/10 font-mono text-[11px] text-zinc-400 shadow-[0_0_30px_rgba(255,255,255,0.05)]">
@@ -85,7 +85,7 @@ export default function Hero() {
             <motion.h2 
               initial={{ y: "130%", opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 2.2, duration: 1.2, ease: [0.6, 0.01, 0, 0.95] }}
+              transition={{ delay: 0.1, duration: 0.7, ease: [0.6, 0.01, 0, 0.95] }}
               className="text-5xl md:text-7xl font-bold tracking-tighter leading-[0.9]">
               MESSANGA<br />MIKE
             </motion.h2>
@@ -93,7 +93,7 @@ export default function Hero() {
           <motion.p 
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ delay: 3.6, duration: 1 }}
+            transition={{ delay: 0.35, duration: 0.6 }}
             className="mt-8 text-zinc-500 font-mono text-xs tracking-widest uppercase flex items-center gap-2 whitespace-nowrap"
           >
             <span className="w-8 h-[1px] bg-zinc-800"></span>
@@ -107,7 +107,7 @@ export default function Hero() {
             ref={portraitRef}
             initial={{ scale: 0.9, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            transition={{ delay: 2, duration: 1.5, ease: "easeOut" }}
+            transition={{ delay: 0, duration: 0.7, ease: "easeOut" }}
             className="relative w-64 h-[26rem] md:w-[22rem] md:h-[32rem] group"
           >
             {/* Background Decorative Rings */}
@@ -133,6 +133,7 @@ export default function Hero() {
               <img 
                 src="/image.png" 
                 alt="Portrait"
+                fetchPriority="high"
                 className="object-contain object-top scale-110 origin-bottom transition-all duration-1000 group-hover:scale-[1.15] drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)] grayscale group-hover:grayscale-0"
                 style={{ 
                   maskImage: 'linear-gradient(to bottom, black 85%, transparent 100%)',
@@ -159,7 +160,7 @@ export default function Hero() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ delay: 2.8, duration: 1 }}
+            transition={{ delay: 0.3, duration: 0.6 }}
             className="space-y-6"
           >
             <div className="flex items-center justify-end gap-3 text-[10px] font-mono tracking-widest text-zinc-600 uppercase">

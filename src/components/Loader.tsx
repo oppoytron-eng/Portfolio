@@ -57,13 +57,13 @@ export default function Loader({ onComplete }: LoaderProps) {
           <motion.div
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ 
-              scale: [0.8, 1, 150], 
+              scale: [0.9, 1, 1, 1.15], 
               opacity: [0, 1, 1, 0],
             }}
             transition={{ 
               duration: 1, 
-              times: [0, 0.1, 0.8, 1],
-              ease: [0.7, 0, 0.3, 1] 
+              times: [0, 0.25, 0.75, 1],
+              ease: 'easeInOut' 
             }}
             onAnimationComplete={() => {
               onComplete();
@@ -74,13 +74,6 @@ export default function Loader({ onComplete }: LoaderProps) {
               WELCOME
             </h1>
           </motion.div>
-          
-          <motion.div 
-            initial={{ opacity: 0 }}
-            animate={{ opacity: [0, 1, 0] }}
-            transition={{ duration: 1.1, times: [0, 0.8, 1] }}
-            className="absolute inset-0 bg-white pointer-events-none"
-          />
         </motion.div>
       )}
     </AnimatePresence>
