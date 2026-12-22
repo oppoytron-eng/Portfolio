@@ -21,9 +21,9 @@ export default function ProjectDetail() {
     return (
       <div className="min-h-screen flex items-center justify-center bg-zinc-950 text-white font-mono uppercase tracking-widest px-6 text-center">
         <div>
-          Projet introuvable.{' '}
+          Project not found.{' '}
           <Link to="/" className="ml-2 underline text-zinc-500 hover:text-white">
-            Retour à l'accueil
+            Back to home
           </Link>
         </div>
       </div>
@@ -48,7 +48,7 @@ export default function ProjectDetail() {
       >
         <Link to="/#projects" className="group flex items-center gap-3 text-xs font-mono tracking-widest uppercase">
           <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
-          Retour aux projets
+          Back to projects
         </Link>
         <div className="text-[10px] font-mono tracking-[0.5em] text-white/40 uppercase hidden sm:block">
           Portfolio — Project Analysis
@@ -102,7 +102,7 @@ export default function ProjectDetail() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-black text-xs font-mono uppercase tracking-widest hover:bg-zinc-200 transition-colors"
               >
-                Voir le projet <ExternalLink size={14} />
+                View project <ExternalLink size={14} />
               </a>
             )}
           </motion.div>
@@ -125,7 +125,7 @@ export default function ProjectDetail() {
                   viewport={{ once: true, margin: '-80px' }}
                   transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
                   className="group relative block w-full text-left cursor-pointer"
-                  aria-label={`Agrandir ${img.alt}`}
+                  aria-label={`Enlarge ${img.alt}`}
                 >
                   <div
                     className={`w-full overflow-hidden rounded-xl border border-zinc-900 bg-zinc-900/50 backdrop-blur-sm shadow-2xl flex items-center justify-center ${
@@ -162,10 +162,10 @@ export default function ProjectDetail() {
             <div className="border border-zinc-900 rounded-xl p-12 bg-zinc-900/30 text-center">
               <Images size={32} strokeWidth={1} className="text-zinc-600 mx-auto mb-4" />
               <p className="text-xs font-mono uppercase tracking-[0.3em] text-zinc-400 mb-3">
-                Captures en attente
+                Screenshots coming soon
               </p>
               <p className="text-sm text-zinc-500 max-w-xl mx-auto leading-relaxed">
-                {project.pendingAssetsNote ?? "Aucune capture n'est encore ajoutée pour ce projet."}
+                {project.pendingAssetsNote ?? "No screenshot has been added for this project yet."}
               </p>
             </div>
           </div>
@@ -179,7 +179,7 @@ export default function ProjectDetail() {
             className="mt-32 pt-24 border-t border-zinc-900 text-center"
           >
             <div className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase mb-4">
-              Projet suivant
+              Next project
             </div>
             <Link
               to={`/project/${nextProject.id}`}

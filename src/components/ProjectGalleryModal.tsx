@@ -97,7 +97,7 @@ export default function ProjectGalleryModal({
           data-lenis-prevent
           role="dialog"
           aria-modal="true"
-          aria-label={`Galerie du projet ${project.title}`}
+          aria-label={`Project gallery: ${project.title}`}
           className="fixed inset-0 z-50 bg-zinc-950/95 backdrop-blur-md flex flex-col"
           onClick={onClose}
         >
@@ -136,14 +136,14 @@ export default function ProjectGalleryModal({
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2 border border-zinc-700 rounded-full text-[10px] font-mono uppercase tracking-widest text-white hover:bg-white hover:text-black transition-all"
                 >
-                  <span className="hidden sm:inline">Voir le projet</span>
+                  <span className="hidden sm:inline">View project</span>
                   <ExternalLink size={14} />
                 </a>
               )}
               <button
                 type="button"
                 onClick={onClose}
-                aria-label="Fermer la galerie"
+                aria-label="Close gallery"
                 className="p-2 rounded-full border border-zinc-800 text-zinc-300 hover:text-white hover:border-zinc-600 transition-colors cursor-pointer"
               >
                 <X size={20} />
@@ -165,7 +165,7 @@ export default function ProjectGalleryModal({
                   <button
                     type="button"
                     onClick={goPrev}
-                    aria-label="Image précédente"
+                    aria-label="Previous image"
                     className="hidden sm:flex absolute left-4 z-10 p-3 rounded-full border border-zinc-800 bg-zinc-900/80 text-white hover:bg-white hover:text-black transition-colors cursor-pointer"
                   >
                     <ChevronLeft size={22} />
@@ -204,7 +204,7 @@ export default function ProjectGalleryModal({
                   <button
                     type="button"
                     onClick={goNext}
-                    aria-label="Image suivante"
+                    aria-label="Next image"
                     className="hidden sm:flex absolute right-4 z-10 p-3 rounded-full border border-zinc-800 bg-zinc-900/80 text-white hover:bg-white hover:text-black transition-colors cursor-pointer"
                   >
                     <ChevronRight size={22} />
@@ -214,10 +214,10 @@ export default function ProjectGalleryModal({
             ) : (
               <div className="max-w-lg text-center border border-zinc-800 rounded-xl p-8 bg-zinc-900/40">
                 <p className="text-sm font-mono uppercase tracking-widest text-zinc-400 mb-3">
-                  Captures en attente
+                  Screenshots coming soon
                 </p>
                 <p className="text-zinc-500 text-sm leading-relaxed">
-                  {project.pendingAssetsNote ?? "Aucune image n'est encore disponible pour ce projet."}
+                  {project.pendingAssetsNote ?? "No image is available for this project yet."}
                 </p>
               </div>
             )}
@@ -236,17 +236,17 @@ export default function ProjectGalleryModal({
                     onClick={goPrev}
                     className="inline-flex items-center gap-1 px-4 py-2 border border-zinc-800 rounded-full text-[10px] font-mono uppercase tracking-widest text-zinc-200 cursor-pointer"
                   >
-                    <ChevronLeft size={14} /> Précédent
+                    <ChevronLeft size={14} /> Previous
                   </button>
                   <span className="text-[10px] font-mono text-zinc-500 uppercase tracking-widest">
-                    Glisser pour naviguer
+                    Swipe to browse
                   </span>
                   <button
                     type="button"
                     onClick={goNext}
                     className="inline-flex items-center gap-1 px-4 py-2 border border-zinc-800 rounded-full text-[10px] font-mono uppercase tracking-widest text-zinc-200 cursor-pointer"
                   >
-                    Suivant <ChevronRight size={14} />
+                    Next <ChevronRight size={14} />
                   </button>
                 </div>
               )}
@@ -260,7 +260,7 @@ export default function ProjectGalleryModal({
                         key={img.src}
                         type="button"
                         onClick={() => setCurrentIndex(i)}
-                        aria-label={`Afficher l'image ${i + 1}`}
+                        aria-label={`Show image ${i + 1}`}
                         className={`relative shrink-0 h-14 w-20 rounded-md overflow-hidden border bg-zinc-900 transition-all cursor-pointer ${
                           active
                             ? 'border-white opacity-100 scale-105'

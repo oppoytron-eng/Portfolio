@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight } from 'lucide-react';
-import { SOCIAL_LINKS } from '../constants';
+import { CONTACT_INFO, SOCIAL_LINKS } from '../constants';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -25,10 +25,21 @@ export default function Contact() {
           LET'S BUILD <br /> SOMETHING BOLD.
         </h2>
 
-        <form className="w-full grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+        <form
+          id="contact-form"
+          onSubmit={(e) => {
+            e.preventDefault();
+            const d = new FormData(e.currentTarget);
+            const subject = encodeURIComponent(`Portfolio inquiry from ${d.get('name')}`);
+            const body = encodeURIComponent(`${d.get('message')}\n\n${d.get('name')} - ${d.get('email')}`);
+            window.location.href = `mailto:${CONTACT_INFO.email}?subject=${subject}&body=${body}`;
+          }}
+          className="w-full grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
           <div className="group relative border-b border-white/20 pb-4">
             <input 
               type="text" 
+              name="name"
+              required
               placeholder="YOUR NAME" 
               className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/20 focus:placeholder:text-white/40 transition-all uppercase tracking-tight"
             />
@@ -37,6 +48,8 @@ export default function Contact() {
           <div className="group relative border-b border-white/20 pb-4">
             <input 
               type="email" 
+              name="email"
+              required
               placeholder="YOUR EMAIL" 
               className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/20 focus:placeholder:text-white/40 transition-all uppercase tracking-tight"
             />
@@ -44,6 +57,8 @@ export default function Contact() {
           </div>
           <div className="md:col-span-2 group relative border-b border-white/20 pb-4">
             <textarea 
+              name="message"
+              required
               placeholder="MESSAGE" 
               rows={1}
               className="w-full bg-transparent border-none outline-none text-xl font-light placeholder:text-white/20 focus:placeholder:text-white/40 transition-all uppercase tracking-tight resize-none"
@@ -52,7 +67,7 @@ export default function Contact() {
           </div>
         </form>
 
-        <button className="group flex items-center gap-4 text-4xl md:text-6xl font-bold tracking-tighter hover:text-white/60 transition-colors">
+        <button type="submit" form="contact-form" className="group flex items-center gap-4 text-4xl md:text-6xl font-bold tracking-tighter hover:text-white/60 transition-colors">
           SEND INQUIRY <ArrowUpRight size={window.innerWidth < 768 ? 32 : 64} className="group-hover:translate-x-2 group-hover:-translate-y-2 transition-transform" />
         </button>
 

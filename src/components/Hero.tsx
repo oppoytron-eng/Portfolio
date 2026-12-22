@@ -97,7 +97,7 @@ export default function Hero() {
             className="mt-8 text-zinc-500 font-mono text-xs tracking-widest uppercase flex items-center gap-2 whitespace-nowrap"
           >
             <span className="w-8 h-[1px] bg-zinc-800"></span>
-            Frontend Developer / Backend Developer / Devops
+            Fullstack Developer / DevOps / Systems Builder
           </motion.p>
         </div>
 
@@ -171,11 +171,10 @@ export default function Hero() {
               System.Status(Online)
             </div>
             <div className="text-sm font-light text-zinc-400 leading-relaxed max-w-[220px] ml-auto">
-              Architecture that thrives on the edge of innovation. 
-              Bridging the gap between design vision and technical execution.
+              Building complete systems, from code to infrastructure: web, mobile and connected platforms, with automated deployment and reliability in mind.
             </div>
             <div className="flex flex-col gap-2 pt-6 border-t border-zinc-900 items-end">
-              <span className="text-[9px] font-mono text-zinc-700">COORD: 51.5074 N, 0.1278 W</span>
+              <span className="text-[9px] font-mono text-zinc-700">COORD: 3.8480 N, 11.5021 E</span>
               <span className="text-[9px] font-mono text-zinc-700">TIMESTAMP: 2026_V3</span>
             </div>
           </motion.div>

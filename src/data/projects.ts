@@ -50,7 +50,7 @@ export function sortImagesNumerically(images: ProjectImage[]): ProjectImage[] {
 const scoliaImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 15 }, (_, i) => ({
     src: `/projects/scolia/${i + 1}.webp`,
-    alt: `Scolia (CarteSchool) — capture d'écran ${i + 1}`,
+    alt: `Scolia (CarteSchool) — screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Web',
   }))
@@ -59,25 +59,25 @@ const scoliaImages: ProjectImage[] = sortImagesNumerically(
 const bensikinImages: ProjectImage[] = sortImagesNumerically([
   ...Array.from({ length: 5 }, (_, i) => ({
     src: `/projects/bensikin/k${i + 1}.webp`,
-    alt: `Bensikin Admin — interface d'administration web ${i + 1}`,
+    alt: `Bensikin Admin — web admin interface ${i + 1}`,
     orientation: 'landscape' as const,
     label: 'Web Admin',
   })),
   ...Array.from({ length: 5 }, (_, i) => ({
     src: `/projects/bensikin/a${20 + i}.webp`,
-    alt: `Bensikin Back-office — vue administration ${20 + i}`,
+    alt: `Bensikin Back-office — admin view ${20 + i}`,
     orientation: 'landscape' as const,
     label: 'Back-office',
   })),
   {
     src: '/projects/bensikin/bs.webp',
-    alt: "Bensikin Mobile — écran de connexion",
+    alt: "Bensikin Mobile — login screen",
     orientation: 'portrait' as const,
     label: 'Mobile',
   },
   ...Array.from({ length: 6 }, (_, i) => ({
     src: `/projects/bensikin/bs${i + 1}.webp`,
-    alt: `Bensikin Mobile — capture d'écran ${i + 1}`,
+    alt: `Bensikin Mobile — screenshot ${i + 1}`,
     orientation: 'portrait' as const,
     label: 'Mobile',
   })),
@@ -86,7 +86,7 @@ const bensikinImages: ProjectImage[] = sortImagesNumerically([
 const connectlyImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 6 }, (_, i) => ({
     src: `/projects/web-eta/p${i + 1}.webp`,
-    alt: `Connectly — capture d'écran ${i + 1}`,
+    alt: `Connectly — screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Web',
   }))
@@ -95,7 +95,7 @@ const connectlyImages: ProjectImage[] = sortImagesNumerically(
 const auraImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 4 }, (_, i) => ({
     src: `/projects/beauty/b${i + 1}.webp`,
-    alt: `L'Officine L'AURA — capture d'écran ${i + 1}`,
+    alt: `L'Officine L'AURA — screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Web',
   }))
@@ -104,7 +104,7 @@ const auraImages: ProjectImage[] = sortImagesNumerically(
 const kyraImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 4 }, (_, i) => ({
     src: `/projects/kyra/c${i + 1}.webp`,
-    alt: `Kyra (Kayla Italian Store) — capture d'écran ${i + 1}`,
+    alt: `Kyra (Kayla Italian Store) — screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Web',
   }))
@@ -113,43 +113,43 @@ const kyraImages: ProjectImage[] = sortImagesNumerically(
 const njangiImages: ProjectImage[] = sortImagesNumerically([
   {
     src: '/projects/njangi/n_m.webp',
-    alt: 'NjangiPay Mobile — caisse de prêts',
+    alt: 'NjangiPay Mobile — loan fund',
     orientation: 'portrait',
     label: 'Mobile',
   },
   {
     src: '/projects/njangi/n_m1.webp',
-    alt: 'NjangiPay Mobile — capture mobile 1',
+    alt: 'NjangiPay Mobile — mobile screenshot 1',
     orientation: 'portrait',
     label: 'Mobile',
   },
   {
     src: '/projects/njangi/n_m2.webp',
-    alt: 'NjangiPay Mobile — capture mobile 2',
+    alt: 'NjangiPay Mobile — mobile screenshot 2',
     orientation: 'portrait',
     label: 'Mobile',
   },
   {
     src: '/projects/njangi/n_w.webp',
-    alt: 'NjangiPay Web — tableau de bord principal',
+    alt: 'NjangiPay Web — main dashboard',
     orientation: 'landscape',
     label: 'Web',
   },
   {
     src: '/projects/njangi/n_w1.webp',
-    alt: 'NjangiPay Web — capture web 1',
+    alt: 'NjangiPay Web — web screenshot 1',
     orientation: 'landscape',
     label: 'Web',
   },
   {
     src: '/projects/njangi/n_w2.webp',
-    alt: 'NjangiPay Web — capture web 2',
+    alt: 'NjangiPay Web — web screenshot 2',
     orientation: 'landscape',
     label: 'Web',
   },
   {
     src: '/projects/njangi/n_w3.webp',
-    alt: 'NjangiPay Web — capture web 3',
+    alt: 'NjangiPay Web — web screenshot 3',
     orientation: 'landscape',
     label: 'Web',
   },
@@ -158,7 +158,7 @@ const njangiImages: ProjectImage[] = sortImagesNumerically([
 const droneImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 4 }, (_, i) => ({
     src: `/projects/drone/D${i + 1}.webp`,
-    alt: `Projet drone — capture de simulation ${i + 1}`,
+    alt: `Drone project — simulation screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Simulation',
   }))
@@ -167,7 +167,7 @@ const droneImages: ProjectImage[] = sortImagesNumerically(
 const kmerfarmImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 8 }, (_, i) => ({
     src: `/projects/kmerfarm/f${i + 1}.webp`,
-    alt: `Kmerfarm — capture d'écran ${i + 1}`,
+    alt: `Kmerfarm — screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Web',
   }))
@@ -176,7 +176,7 @@ const kmerfarmImages: ProjectImage[] = sortImagesNumerically(
 const mbioImages: ProjectImage[] = sortImagesNumerically(
   Array.from({ length: 5 }, (_, i) => ({
     src: `/projects/bensikin/a${20 + i}.webp`,
-    alt: `MBIO-BACK-OFFICE — capture d'écran ${i + 1}`,
+    alt: `MBIO-BACK-OFFICE — screenshot ${i + 1}`,
     orientation: 'landscape',
     label: 'Web',
   }))
@@ -191,11 +191,11 @@ export const PROJECTS: Project[] = [
     aliases: ['scolia'],
     title: 'Scolia (CarteSchool)',
     shortDescription:
-      "Gestion des cartes d'identité scolaires : capture photo, validation, QR codes et génération PDF pour impression.",
+      "School ID card management: photo capture, validation, QR codes and print-ready PDF generation.",
     description:
-      "Plateforme web de gestion des cartes scolaires permettant l'administration des établissements, des classes, des élèves et des utilisateurs multi-rôles (Admin, Proviseur, Surveillant, Opérateur). Les captures montrent la capture et validation de photos, la génération de QR codes, le suivi des travaux d'impression par classe et les notifications.",
+      "Web platform for school ID cards, covering schools, classes, students and multi-role users (Admin, Principal, Supervisor, Operator), with photo capture and validation, QR code generation, per-class print job tracking and notifications.",
     types: ['Web'],
-    technologies: ['À compléter'],
+    technologies: ['Web', 'PDF & QR'],
     url: 'https://scolia.services-ztf.com/login',
     coverImage: '/projects/scolia/1.webp',
     coverOrientation: 'landscape',
@@ -207,11 +207,11 @@ export const PROJECTS: Project[] = [
     id: 'bensikin',
     title: 'Bensikin',
     shortDescription:
-      "Plateforme moto-taxi regroupant le back-office d'administration web et l'application mobile chauffeur/client.",
+      "Motorcycle taxi platform combining a web admin back-office and a driver/customer mobile app.",
     description:
-      "Écosystème complet moto-taxi présenté sur une même fiche : panneau d'administration web BENSIKIN Admin (tableau de bord, courses, chauffeurs, KYC, clients, finances, notifications, paramètres, audit), vues back-office sombres et application mobile (connexion, disponibilité en ligne, carte, performances du jour, missions, portefeuille et documents).",
+      "Complete motorcycle taxi ecosystem: web admin panel (dashboard, rides, drivers, KYC, customers, finances, notifications, settings, audit) and mobile app (login, online availability, map, daily performance, missions, wallet and documents).",
     types: ['Web', 'Mobile'],
-    technologies: ['À compléter'],
+    technologies: ['Web & Mobile', 'Real time'],
     url: 'https://bensikin.services-ztf.com/admin/login',
     coverImage: '/projects/bensikin/k2.webp',
     coverOrientation: 'landscape',
@@ -223,11 +223,11 @@ export const PROJECTS: Project[] = [
     id: 'njangi',
     title: 'NjangiPay (Njangi)',
     shortDescription:
-      "Gestion de tontines et caisses de prêts sur web et mobile : cotisations, séances, trésorerie et suivi des membres.",
+      "Tontine and loan fund management on web and mobile: contributions, meetings, treasury and member tracking.",
     description:
-      "Application web et mobile dédiée aux tontines et associations : tableau de bord de trésorerie en FCFA, gestion des membres et garants, règlement intérieur, séances et tours, cotisations Mobile Money, caisse de prêts (plafond 3× épargne, approbation du bureau, suivi des remboursements), caisse de secours et grand livre comptable.",
+      "Web and mobile app for tontines and associations: treasury dashboard in FCFA, members and guarantors, internal rules, meetings and rounds, Mobile Money contributions, loan fund with board approval and repayment tracking, emergency fund and general ledger.",
     types: ['Web', 'Mobile'],
-    technologies: ['À compléter'],
+    technologies: ['Fintech', 'Web & Mobile'],
     coverImage: '/projects/njangi/n_w.webp',
     coverOrientation: 'landscape',
     accentColor: 'bg-amber-950',
@@ -237,11 +237,11 @@ export const PROJECTS: Project[] = [
     id: 'kmerfarm',
     title: 'Kmerfarm',
     shortDescription:
-      "Plateforme e-commerce agricole au Cameroun : animaux d'élevage, semences, provenderie, équipements et paiement Mobile Money.",
+      "Agricultural e-commerce platform in Cameroon: livestock, seeds, animal feed, equipment and Mobile Money payment.",
     description:
-      "Marketplace agricole dédiée aux agriculteurs et éleveurs du Cameroun. Les captures présentent le catalogue par catégories (animaux d'élevage, semences agricoles, provenderie, équipements), la recherche, le panier, la livraison par point relais et la validation de commande avec paiement Orange Money et MTN Mobile Money.",
+      "Marketplace for farmers and breeders in Cameroon: category catalogue, search, cart, pickup point delivery and checkout with Orange Money and MTN Mobile Money.",
     types: ['Web'],
-    technologies: ['À compléter'],
+    technologies: ['E-commerce', 'Mobile Money'],
     coverImage: '/projects/kmerfarm/f1.webp',
     coverOrientation: 'landscape',
     accentColor: 'bg-emerald-950',
@@ -252,11 +252,11 @@ export const PROJECTS: Project[] = [
     aliases: ['web-eta'],
     title: 'Connectly',
     shortDescription:
-      "Application web de messagerie d'équipe et communautaire avec groupes, conversations et mode démo.",
+      "Team and community messaging web app with groups, conversations and a demo mode.",
     description:
-      "Interface web de messagerie permettant la connexion utilisateur (avec mode démo), la navigation entre Messages, Notifications, Profil et Réglages, ainsi que la gestion des groupes publics, conversations ouvertes, personnes et invitations.",
+      "Web messaging interface with user login (and demo mode), Messages, Notifications, Profile and Settings, plus management of public groups, open conversations, people and invitations.",
     types: ['Web'],
-    technologies: ['À compléter'],
+    technologies: ['Messaging', 'Web'],
     url: 'https://web-eta-two-94.vercel.app/',
     coverImage: '/projects/web-eta/p2.webp',
     coverOrientation: 'landscape',
@@ -268,11 +268,11 @@ export const PROJECTS: Project[] = [
     aliases: ['beauty-liard'],
     title: "L'Officine L'AURA",
     shortDescription:
-      "Site vitrine et configurateur de soins dermatologiques botaniques sur mesure (sérum personnalisé).",
+      "Showcase site and configurator for made-to-measure botanical skincare (custom serum).",
     description:
-      "Expérience web cosmétique axée sur la formulation sur mesure : présentation éditoriale, navigation vers les diagnostics et formules, et atelier de synthèse interactif permettant d'ajuster les concentrations d'ingrédients actifs (ex. Céleste Centella, Hyaluronique Pur, Squalane Végétal).",
+      "Cosmetics web experience built around custom formulation: editorial presentation, access to diagnostics and formulas, and an interactive workshop to adjust active ingredient concentrations.",
     types: ['Web'],
-    technologies: ['À compléter'],
+    technologies: ['Configurator', 'Web'],
     url: 'https://beauty-liard-one.vercel.app/#hero',
     coverImage: '/projects/beauty/b1.webp',
     coverOrientation: 'landscape',
@@ -283,11 +283,11 @@ export const PROJECTS: Project[] = [
     id: 'kyra',
     title: 'Kyra (Kayla Italian Store)',
     shortDescription:
-      "Boutique vitrine de prêt-à-porter haut de gamme et maroquinerie d'Italie avec filtrage par maison et commande WhatsApp.",
+      "Online storefront for premium Italian ready-to-wear and leather goods, with brand filtering and WhatsApp ordering.",
     description:
-      "Site web pour une boutique de mode basée à Yaoundé (Awaé) : mise en avant de pièces importées d'Europe, catalogue filtrable par maisons et marques (Versace Jeans Couture, Valentino, Lancaster, Karl Lagerfeld, etc.), réservation directe via WhatsApp et informations de livraison.",
+      "Website for a fashion boutique in Awae, Yaoundé: items imported from Europe, catalogue filtered by house and brand, direct booking via WhatsApp and delivery information.",
     types: ['Web'],
-    technologies: ['À compléter'],
+    technologies: ['E-commerce', 'WhatsApp'],
     url: 'https://kyra-website-rose.vercel.app/',
     coverImage: '/projects/kyra/c1.webp',
     coverOrientation: 'landscape',
@@ -296,11 +296,11 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'drone-project',
-    title: 'Projet drone',
+    title: 'Drone project',
     shortDescription:
-      "Simulation de vol et de flotte de drones sous Gazebo avec contrôle et télémétrie PX4 via QGroundControl.",
+      "Drone flight and fleet simulation in Gazebo, with PX4 control and telemetry through QGroundControl.",
     description:
-      "Captures de simulation de drones multicoptères (modèle x500_mono_cam et essaim de cinq drones X3) dans Gazebo, couplées au suivi carte, statut de décollage/vol et télémétrie dans QGroundControl (PX4 Autopilot).",
+      "Multicopter simulations (x500_mono_cam model and a swarm of five X3 drones) in Gazebo, with map tracking, takeoff and flight status and telemetry in QGroundControl (PX4 Autopilot).",
     types: ['Drone'],
     technologies: ['Gazebo', 'PX4 Autopilot', 'QGroundControl'],
     coverImage: '/projects/drone/D3.webp',
@@ -313,11 +313,11 @@ export const PROJECTS: Project[] = [
     id: 'mbio-back-office',
     title: 'MBIO-BACK-OFFICE',
     shortDescription:
-      "Tableau de bord d'administration pour le suivi des chauffeurs, clients, courses et revenus en temps réel.",
+      "Admin dashboard to track drivers, customers, rides and revenue in real time.",
     description:
-      "Interface back-office d'administration (« MBIO Back Office · Guard Group2 ») affichée sur les captures existantes : tableau de bord synthétique (chauffeurs en ligne/hors ligne, clients, courses, revenus en FCFA, notifications, sessions actives) et sections de gestion des clients, courses, chauffeurs, finances, rôles et paramètres.",
+      "Administration back-office: summary dashboard (drivers online and offline, customers, rides, revenue in FCFA, notifications, active sessions) and management of customers, rides, drivers, finances, roles and settings.",
     types: ['Web'],
-    technologies: ['À compléter'],
+    technologies: ['Dashboard', 'Real time'],
     coverImage: '/projects/bensikin/a24.webp',
     coverOrientation: 'landscape',
     accentColor: 'bg-purple-900',

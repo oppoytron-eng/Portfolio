@@ -5,15 +5,15 @@ import { ExternalLink, Images, ArrowUpRight } from 'lucide-react';
 import { Project, ProjectCategory, PROJECTS, sortImagesNumerically } from '../data/projects';
 import ProjectGalleryModal from './ProjectGalleryModal';
 
-const FILTERS: Array<'Tous' | ProjectCategory> = ['Tous', 'Web', 'Mobile', 'Drone'];
+const FILTERS: Array<'All' | ProjectCategory> = ['All', 'Web', 'Mobile', 'Drone'];
 
 export default function ProjectsGrid() {
-  const [activeFilter, setActiveFilter] = useState<'Tous' | ProjectCategory>('Tous');
+  const [activeFilter, setActiveFilter] = useState<'All' | ProjectCategory>('All');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [detectedPortrait, setDetectedPortrait] = useState<Record<string, boolean>>({});
 
   const filteredProjects = useMemo(() => {
-    if (activeFilter === 'Tous') return PROJECTS;
+    if (activeFilter === 'All') return PROJECTS;
     return PROJECTS.filter((project) => project.types.includes(activeFilter));
   }, [activeFilter]);
 
@@ -32,17 +32,17 @@ export default function ProjectsGrid() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
           <div>
             <div className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase mb-4">
-              [ Projets — Archive ]
+              [ Projects — Archive ]
             </div>
             <h2 className="text-4xl sm:text-6xl font-bold tracking-tighter text-white">
-              ALL PROJECTS
+              PROJECTS & SYSTEMS
             </h2>
           </div>
 
           <div
             className="flex flex-wrap gap-2"
             role="tablist"
-            aria-label="Filtrer les projets par type"
+            aria-label="Filter projects by type"
           >
             {FILTERS.map((filter) => {
               const isActive = activeFilter === filter;
@@ -91,8 +91,8 @@ export default function ProjectsGrid() {
                   disabled={project.images.length === 0}
                   aria-label={
                     project.images.length > 0
-                      ? `Ouvrir la galerie de ${project.title}`
-                      : `Aucune image disponible pour ${project.title}`
+                      ? `Open the gallery of ${project.title}`
+                      : `No image available for ${project.title}`
                   }
                   className={`relative aspect-video w-full overflow-hidden border-b border-zinc-900 text-left ${project.accentColor} ${
                     project.images.length > 0 ? 'cursor-pointer' : 'cursor-default'
@@ -102,7 +102,7 @@ export default function ProjectsGrid() {
                     <>
                       <img
                         src={cover}
-                        alt={`Aperçu du projet ${project.title}`}
+                        alt={`Preview of ${project.title}`}
                         loading="lazy"
                         onLoad={(e) => {
                           const img = e.currentTarget;
@@ -122,7 +122,7 @@ export default function ProjectsGrid() {
                     <div className="w-full h-full bg-zinc-900/90 flex flex-col items-center justify-center p-6 text-center">
                       <Images size={28} strokeWidth={1} className="text-zinc-600 mb-3" />
                       <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-zinc-400">
-                        Captures en attente
+                        Screenshots coming soon
                       </span>
                       {project.pendingAssetsNote && (
                         <p className="text-[11px] text-zinc-600 mt-2 max-w-[260px] leading-relaxed">
@@ -182,7 +182,7 @@ export default function ProjectsGrid() {
                         onClick={() => handleCardOpen(project)}
                         className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-zinc-700 text-[10px] font-mono uppercase tracking-widest text-white hover:bg-white hover:text-black transition-all cursor-pointer"
                       >
-                        Galerie
+                        Gallery
                       </button>
                     ) : null}
 
@@ -190,8 +190,14 @@ export default function ProjectsGrid() {
                       to={`/project/${project.id}`}
                       className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-zinc-800 text-[10px] font-mono uppercase tracking-widest text-zinc-300 hover:border-zinc-500 hover:text-white transition-all"
                     >
-                      Fiche <ArrowUpRight size={13} />
+                      Details <ArrowUpRight size={13} />
                     </Link>
+
+                    {!project.url && (
+                      <span aria-disabled="true" className="ml-auto px-4 py-2 rounded-full border border-zinc-900 text-[10px] font-mono uppercase tracking-widest text-zinc-600 cursor-not-allowed">
+                        No public demo
+                      </span>
+                    )}
 
                     {project.url && (
                       <a
@@ -200,7 +206,7 @@ export default function ProjectsGrid() {
                         rel="noopener noreferrer"
                         className="ml-auto inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-black text-[10px] font-mono uppercase tracking-widest hover:bg-zinc-200 transition-all"
                       >
-                        Voir le projet <ExternalLink size={12} />
+                        View project <ExternalLink size={12} />
                       </a>
                     )}
                   </div>

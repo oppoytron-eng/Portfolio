@@ -90,7 +90,7 @@ export default function About() {
               [ 01 — Mission ]
             </div>
             <h2 className="text-4xl md:text-5xl font-bold tracking-tighter text-white leading-tight">
-              Engineering <span className="text-zinc-500">the full-stack baseline</span> through architectural precision.
+              Designing <span className="text-zinc-500">complete systems</span>, from software architecture to deployment.
             </h2>
           </div>
           
@@ -98,10 +98,10 @@ export default function About() {
           <div className="lg:col-span-8">
             <div className="space-y-10">
               <p className="reveal-text text-2xl md:text-3xl font-light text-zinc-300 leading-relaxed">
-                I am a <span className="text-white font-medium italic underline underline-offset-[12px] decoration-zinc-800">Fullstack Engineer & DevOps Specialist</span> dedicated to building resilient, scalable, and highly automated digital ecosystems.
+                I am a <span className="text-white font-medium italic underline underline-offset-[12px] decoration-zinc-800">Fullstack Developer, DevOps and systems builder</span> creating connected digital ecosystems: mobile apps, web interfaces, admin back-offices and embedded systems.
               </p>
               <p className="reveal-text text-xl md:text-2xl font-light text-zinc-400 leading-relaxed">
-                My work exists at the intersection of <span className="text-white">clean code architecture</span> and cloud infrastructure, bridging the gap between seamless user interfaces and high-availability systems.
+                From business logic (Mobile Money payments, fleet management, fintech, telemetry) to <span className="text-white">server automation</span>, I design each project as one system built to be robust, scalable and maintainable.
               </p>
             </div>
 
@@ -109,19 +109,19 @@ export default function About() {
             <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-16 pt-20 border-t border-zinc-900/50 reveal-text">
                <div className="space-y-5 group">
                  <h4 className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase group-hover:text-zinc-400 transition-colors">
-                   Architectural Focus
+                   Systems & Fullstack Engineering
                  </h4>
                  <p className="text-zinc-500 font-light leading-relaxed text-base group-hover:text-zinc-400 transition-colors">
-                  Scalable architectures paired with robust CI/CD pipelines. I believe that deployment reliability should not be an afterthought, but a core structural element.
+                  Coherent multi-platform architectures connecting user apps, admin dashboards, APIs and physical or simulated systems.
                  </p>
                </div>
 
                <div className="space-y-5 group">
                  <h4 className="text-[10px] font-mono tracking-[0.4em] text-zinc-600 uppercase group-hover:text-zinc-400 transition-colors">
-                   Operational Philosophy
+                   DevOps & Deployment Culture
                  </h4>
                  <p className="text-zinc-500 font-light leading-relaxed text-base group-hover:text-zinc-400 transition-colors">
-                  Stability is performance. A 99.9% uptime is the standard. I leverage cloud-native technologies to ensure seamless scalability and system resilience.
+                  Continuous integration, automated deployments and infrastructure management to keep each system running smoothly and securely.
                  </p>
                </div>
             </div>
